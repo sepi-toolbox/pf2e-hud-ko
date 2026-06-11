@@ -1,0 +1,512 @@
+{
+    "pf2e-hud": {
+        "keybindings": {
+            "persistent": {
+                "setActor": {
+                    "name": "고정 액터 설정",
+                    "hint": "선택된 토큰의 액터를 고정 액터로 설정합니다."
+                }
+            },
+            "sidebar": {
+                "filter": {
+                    "name": "사이드바 필터 사용",
+                    "hint": "현재 사이드바 내용을 필터링할 수 있도록 합니다."
+                }
+            },
+            "tracker": {
+                "alternate": {
+                    "name": "대체 컨트롤",
+                    "hint": "전투 트래커 컨트롤을 추가 옵션을 표시하도록 전환합니다."
+                }
+            }
+        },
+        "settings": {
+            "menus": {
+                "healthStatusMenu": {
+                    "name": "건강 상태",
+                    "label": "건강 상태 설정",
+                    "hint": "HUD에 표시할 건강 상태 구분을 설정합니다."
+                }
+            },
+            "enabled": {
+                "name": "활성화",
+                "hint": "이 HUD 요소를 클라이언트에서 활성화합니다."
+            },
+            "dice": {
+                "title": "주사위 패널"
+            },
+            "foundrySidebar": {
+                "title": "Foundry 사이드바",
+                "expand": {
+                    "name": "로드 시 자동 확장",
+                    "hint": "페이지 로드 시 Foundry 사이드바를 강제로 확장합니다."
+                },
+                "noFormat": {
+                    "name": "포맷 패널 숨기기",
+                    "hint": "채팅의 포맷 패널이 제거됩니다."
+                },
+                "noRollMode": {
+                    "name": "굴림 모드 숨기기",
+                    "hint": "채팅의 굴림 모드 버튼이 제거됩니다."
+                }
+            },
+            "global": {
+                "alwaysFilter": {
+                    "name": "사이드바 필터 항상 표시",
+                    "hint": "사이드바 필터 입력란이 단축키 없이도 항상 표시됩니다."
+                },
+                "highestSpeed": {
+                    "name": "최고 속도 표시",
+                    "hint": "수동으로 속도를 선택하지 않은 경우, 지상 속도가 0이 아니더라도 항상 가장 빠른 속도가 표시됩니다."
+                },
+                "useModifiers": {
+                    "name": "수정자 사용",
+                    "hint": "다양한 HUD 요소에서 난이도 값 대신 수정자를 표시합니다."
+                }
+            },
+            "advanced": {
+                "alliance": {
+                    "name": "동맹 버튼",
+                    "hint": "HUD에 동맹/성향 버튼을 표시합니다."
+                }
+            },
+            "persistent": {
+                "title": "고정 HUD",
+                "autoFill": {
+                    "name": "NPC 자동 채우기",
+                    "hint": "수동 변경이 없는 경우, 단축 슬롯이 자동으로 채워집니다."
+                },
+                "display": {
+                    "name": "표시 위치",
+                    "hint": "UI에서 HUD가 표시될 위치입니다.",
+                    "choices": {
+                        "disabled": "비활성화",
+                        "left": "왼쪽",
+                        "middle": "가운데"
+                    }
+                },
+                "selection": {
+                    "name": "선택 모드",
+                    "hint": "고정 액터의 선택 모드입니다.",
+                    "choices": {
+                        "manual": "수동 선택",
+                        "select": "토큰 선택 시",
+                        "combat": "현재 전투원"
+                    }
+                },
+                "shiftEffect": {
+                    "name": "효과 사용 시 Shift 누르기",
+                    "hint": "활성화하면 HUD 효과 아이콘과 상호작용하려면 'Shift' 키를 눌러야 합니다."
+                },
+                "slots": {
+                    "name": "추가 단축 슬롯",
+                    "hint": "HUD에 추가할 추가 단축 슬롯 개수입니다."
+                }
+            },
+            "sidebar": {
+                "title": "사이드바"
+            },
+            "time": {
+                "title": "시간 추적기",
+                "enabled": {
+                    "hint": "이 HUD 요소를 클라이언트에서 활성화합니다. '플레이어 접근' 시스템 월드클락 설정이 비활성화된 경우 무시됩니다."
+                }
+            },
+            "token": {
+                "title": "토큰 HUD",
+                "activation": {
+                    "name": "활성화 모드",
+                    "hint": "토큰 HUD를 활성화할 모드를 선택합니다.",
+                    "choices": {
+                        "disabled": "비활성화",
+                        "first": "첫 번째 클릭 시",
+                        "second": "두 번째 클릭 시"
+                    }
+                },
+                "mode": {
+                    "name": "표시 모드",
+                    "hint": "토큰 HUD의 표시 모드를 선택합니다.",
+                    "choices": {
+                        "exploded": "분리",
+                        "left": "그룹화 (왼쪽)",
+                        "right": "그룹화 (오른쪽)"
+                    }
+                }
+            },
+            "tooltip": {
+                "title": "토큰 툴팁",
+                "delay": {
+                    "name": "툴팁 지연 시간",
+                    "hint": "화면에 툴팁이 표시되기까지의 지연 시간(밀리초)입니다."
+                },
+                "distance": {
+                    "name": "거리 표시",
+                    "hint": "호버한 토큰과 자동으로 추정된 토큰 사이의 거리를 표시합니다. 장면 단위가 기본값이 아닌 경우 모듈은 장면 단위를 대신 사용합니다.",
+                    "choices": {
+                        "never": "표시 안 함",
+                        "idiot": "피트(ft)",
+                        "smart": "미터(m)",
+                        "weird": "칸 수"
+                    }
+                },
+                "draw": {
+                    "name": "거리 표시선 두께",
+                    "hint": "호버한 토큰과 '거리' 대상 사이에 이 두께의 선을 그립니다."
+                },
+                "status": {
+                    "name": "건강 상태 표시",
+                    "hint": "월드에서 활성화된 경우 툴팁에 건강 상태를 표시합니다."
+                }
+            },
+            "tracker": {
+                "title": "전투 트래커",
+                "partyAsObserved": {
+                    "name": "파티 동맹을 관찰됨으로 처리",
+                    "hint": "'파티' 동맹의 액터를 건강 정보 표시를 위해 플레이어에게 관찰된 것으로 간주합니다. '파티' 액터와는 다릅니다."
+                },
+                "started": {
+                    "name": "전투 시작 시에만 표시",
+                    "hint": "전투가 실제로 시작된 경우에만 플레이어에게 트래커가 표시됩니다(참여 중인 전투원도 필요)."
+                },
+                "textureScaling": {
+                    "name": "텍스처 스케일링",
+                    "hint": "토큰 텍스처 스케일링에 따라 전투원 이미지를 반전 스케일링합니다."
+                }
+            }
+        },
+        "actions": {
+            "drive": {
+                "drive1": "주행 <span class=\"action-glyph\">1</span>",
+                "drive2": "주행 <span class=\"action-glyph\">2</span>",
+                "drive3": "주행 <span class=\"action-glyph\">3</span>"
+            }
+        },
+        "actor-hud": {
+            "alliance": "동맹: {value}",
+            "temp": "임시 생명점",
+            "resolve": "결의 점수 사용"
+        },
+        "avatar-editor": {
+            "title": "아바타 편집 - {name}",
+            "cancel": "취소",
+            "color": {
+                "background": "배경 색상",
+                "enabled": "배경 색상 사용"
+            },
+            "contain": "맞춤",
+            "reset": "초기화",
+            "save": "저장",
+            "src": {
+                "actor": "액터 이미지 사용",
+                "token": "토큰 이미지 사용",
+                "none": "유효한 이미지 출처를 찾을 수 없습니다",
+                "video": "이 기능에서는 비디오가 지원되지 않습니다"
+            }
+        },
+        "dialogs": {
+            "alternates": {
+                "dc": "난이도(DC)",
+                "drag": "드래그하여 단축키 생성",
+                "statistic": "능력 판정",
+                "title": "행동 변형 - {label}",
+                "yes": "변형 사용"
+            },
+            "resolve": {
+                "title": "결의 점수 사용",
+                "full": "{name}의 체력이 가득 차서 휴식이 필요 없습니다.",
+                "breather": {
+                    "label": "한숨 돌리기",
+                    "hint": "10분 동안 휴식하고 결의 점수 1점을 소모하여 모든 체력을 회복합니다."
+                },
+                "steel": {
+                    "hint": "행동 1개를 사용하고 결의 점수 1점을 소모하여 체력의 절반을 회복합니다."
+                },
+                "yes": "결의 점수 사용"
+            }
+        },
+        "edit-shortcut": {
+            "image": "이미지 경로",
+            "name": "단축키 이름",
+            "yes": "저장"
+        },
+        "group-perception": {
+            "title": "단체 감지 판정",
+            "search": "능동적으로 탐색 중"
+        },
+        "health-status": {
+            "title": "건강 상태",
+            "enabled": "활성화",
+            "add": "마커 추가",
+            "delete": "마커 삭제",
+            "save": "저장",
+            "cancel": "취소",
+            "import": {
+                "title": "건강 상태 가져오기",
+                "yes": "가져오기",
+                "no": "취소",
+                "error": "제공된 데이터가 유효하지 않습니다."
+            },
+            "export": {
+                "title": "건강 상태 내보내기",
+                "confirm": "건강 상태가 클립보드에 복사되었습니다."
+            },
+            "default": "사망, 죽음 직전, 상태 나쁨, 좋은 시절은 지났음, 가벼운 부상, 매우 멀쩡함"
+        },
+        "leftClick": "[좌클릭]",
+        "no-selection": "유효한 생물을 최소 한 개 이상 선택해야 합니다.",
+        "persistent": {
+            "effects": {
+                "shift": "Shift",
+                "toggle": "효과 토글"
+            },
+            "error": {
+                "selectOne": "고정 액터로 설정할 NPC/캐릭터 토큰 하나를 선택하세요."
+            },
+            "menu": {
+                "clean": {
+                    "always": "초상화에 UI 항상 표시",
+                    "hover": "초상화에 마우스를 올렸을 때만 UI 표시"
+                },
+                "editAvatar": "아바타 편집",
+                "lockOwned": {
+                    "lock": "소유한 액터 선택 방지",
+                    "unlock": "소유한 액터 선택 허용"
+                },
+                "pin": "액터 고정",
+                "setActor": {
+                    "set": "선택한 토큰을 고정 액터로 설정",
+                    "unset": "고정 액터 해제"
+                }
+            },
+            "ownedActor": {
+                "drag": {
+                    "exist": "이 장면에는 이미 이 액터의 토큰이 있습니다."
+                },
+                "unpin": "액터 고정 해제"
+            },
+            "pan": {
+                "none": "이 액터는 현재 장면에 활성 토큰이 없습니다."
+            },
+            "patch": {
+                "browser": "콘텐츠 모음 열기",
+                "check-prompt": "판정 프롬프트 생성",
+                "gm-screen": "GM 스크린 열기",
+                "group-perception": "단체 감지 판정 굴리기",
+                "identify-menu": "식별 메뉴 열기",
+                "player-screen": "플레이어 스크린 열기",
+                "random-pick": "무작위 대상 선택",
+                "select-all": "플레이어 토큰 선택",
+                "set-journal": "저널 항목 선택",
+                "travel-sheet": "이동 시간 계산"
+            },
+            "shortcuts": {
+                "clear": {
+                    "title": "단축키 지우기",
+                    "all": "모든 단축키 세트",
+                    "hint": "다음 단축키를 정말 삭제하시겠습니까?",
+                    "set": "현재 세트만",
+                    "yes": "삭제"
+                },
+                "copy": {
+                    "title": "사용자 단축키 복사",
+                    "hint": "단축키를 복사할 사용자를 선택하세요.",
+                    "label": "사용자 소유자",
+                    "none": "이 액터에는 다른 소유자가 없습니다.",
+                    "yes": "복사"
+                },
+                "fill": {
+                    "title": "단축키 자동 채우기",
+                    "content": "단축키를 자동으로 채우시겠습니까?",
+                    "yes": "자동 채우기"
+                },
+                "tab": "단축키 세트 변경"
+            }
+        },
+        "pin-token": {
+            "notify": "즐겨찾기로 고정할 토큰을 선택하세요."
+        },
+        "popup": {
+            "shortcut": {
+                "config": "단축키 사용자 지정"
+            }
+        },
+        "random-pick": {
+            "title": "어느 것을 고를까요"
+        },
+        "recall-knowledge": {
+            "result": "결과",
+            "modifier": "수정자",
+            "target": "대상",
+            "first": "1차",
+            "second": "2차",
+            "third": "3차",
+            "fourth": "4차",
+            "fifth": "5차",
+            "sixth": "6차",
+            "dc": "DC",
+            "unspecific": "비특정",
+            "specific": "특정",
+            "skill": "기술",
+            "lore": "지식 기술",
+            "proficiency": "숙련도"
+        },
+        "rightClick": "[우클릭]",
+        "scene": {
+            "visible": {
+                "hint": "이 장면에 표시될 HUD 요소를 선택합니다.",
+                "label": "표시되는 HUD 요소"
+            }
+        },
+        "set-journal": {
+            "uuid": {
+                "label": "저널 UUID"
+            },
+            "world": {
+                "label": "월드 저널"
+            },
+            "yes": "저널 설정"
+        },
+        "shortcuts": {
+            "blast": {
+                "cost": {
+                    "label": "원소 폭발 비용"
+                }
+            },
+            "error": {
+                "locked": "단축키가 핫바와 함께 잠겨 있습니다",
+                "notHUD": "단축키를 만들려면 HUD 자체에서 요소를 드래그해야 합니다.",
+                "notScript": "스크립트 매크로만 단축키에 추가할 수 있습니다.",
+                "wrongActor": "동일한 고정 액터에서만 단축키를 만들 수 있습니다.",
+                "wrongData": "제공된 데이터가 유효하지 않습니다.",
+                "wrongType": "해당 유형의 단축키를 만들 수 없습니다."
+            },
+            "tooltip": {
+                "active": "활성",
+                "altUse": {
+                    "blast": "폭발 창",
+                    "skillAction": "변형 메뉴",
+                    "strike": "타격 창",
+                    "toggle": "하위 옵션 선택"
+                },
+                "click": {
+                    "control": "[Ctrl-우클릭]",
+                    "middle": "[가운데 클릭] 단축키 제거",
+                    "popup": "단축키 팝업"
+                },
+                "disabled": "비활성화",
+                "enabled": "활성화",
+                "inactive": "비활성",
+                "subtitle": {
+                    "blast": "원소 폭발",
+                    "extraAction": "추가 행동",
+                    "macro": "자체 실행 매크로",
+                    "spell": "주문시전",
+                    "skillAction": "기술 행동",
+                    "strike": "타격 공격",
+                    "toggle": "굴림 옵션"
+                },
+                "reason": {
+                    "available": "현재 사용 불가",
+                    "broken": "고립된 주문",
+                    "charges": "남은 충전 없음",
+                    "combat": "전투 중이 아님",
+                    "dropped": "휴대하지 않은 아이템",
+                    "equip": "장비되지 않음",
+                    "expended": "소모된 주문",
+                    "focus": "집중점 비어 있음",
+                    "hands": "여유 손 없음",
+                    "macro": "일치하는 매크로 없음",
+                    "match": "일치하는 아이템 없음",
+                    "prepared": "준비되지 않은 주문",
+                    "quantity": "수량이 0",
+                    "rank": "해당 등급 시전 불가",
+                    "tactic": "준비된 전술이 아님",
+                    "uses": "남은 사용 횟수 없음",
+                    "vessel": "주된 그릇이 아님"
+                }
+            },
+            "use": {
+                "toggle": "이 토글은 항상 활성화되어 있습니다"
+            }
+        },
+        "sidebar": {
+            "filter": "사이드바 필터",
+            "actions": {
+                "area-fire": "원뿔/직선/광선 {range} ft.",
+                "auto-fire": "원뿔 {range} ft.",
+                "blasts": "원소 폭발",
+                "ranged": "사거리 {max} ft.",
+                "rangedWithIncrement": "사거리 {increment}/{max} ft.",
+                "reach": "도달거리 {reach} ft.",
+                "reset": "사용 횟수 초기화",
+                "shields": {
+                    "shown": "방패 표시 중",
+                    "hidden": "방패 숨김 중"
+                },
+                "stances": "자세",
+                "stowedWeapons": {
+                    "shown": "수납된 아이템 표시 중",
+                    "hidden": "수납된 아이템 숨김 중"
+                },
+                "thrown": "투척 {increment}/{max} ft."
+            },
+            "extras": {
+                "delete": {
+                    "title": "매크로 삭제",
+                    "content": "이 매크로를 정말 삭제하시겠습니까?"
+                },
+                "edit": "매크로 편집",
+                "noMacro": "여기에 매크로를 드롭하세요",
+                "use": "매크로 실행"
+            },
+            "removeEffect": "효과 제거",
+            "skills": {
+                "alternate": "[우클릭] 변형 메뉴",
+                "hideUntrained": "비숙련 숨기기",
+                "proficient": "숙련됨"
+            },
+            "spells": {
+                "broken": "고립된 주문",
+                "cast": "주문 시전"
+            }
+        },
+        "sidebars": {
+            "actions": "행동",
+            "extras": "기타",
+            "feats": "재주",
+            "items": "소지품",
+            "skills": "기술",
+            "spells": "주문시전"
+        },
+        "spellcasting": {
+            "charges": "충전",
+            "staff": "지팡이"
+        },
+        "tooltip": {
+            "distance": {
+                "feet": "ft.",
+                "meter": "m",
+                "square": "칸"
+            }
+        },
+        "tracker": {
+            "award": "보상: {xp} XP",
+            "collapsed": "접힘, 클릭하여 펼치기",
+            "delay": "차례 지연",
+            "expanded": "펼침, 클릭하여 접기",
+            "fake": {
+                "nothing": "전투가 시작되지 않음",
+                "secret": "비밀스러운 무언가가 일어나고 있습니다"
+            },
+            "force-turn": "전투 차례 강제 적용",
+            "join": "차례 참여",
+            "unknown": "알 수 없음"
+        },
+        "use-resolve": {
+            "full": "{name}의 체력이 가득 차서 휴식이 필요 없습니다.",
+            "breather": {
+                "used": "{name}이(가) {ratio} SP를 가진 상태에서 결의 점수 1점을 소모하여 10분간 한숨 돌립니다. 체력이 회복되었습니다."
+            }
+        }
+    }
+}

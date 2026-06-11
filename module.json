@@ -1,11 +1,14 @@
 {
     "id": "pf2e-hud",
-    "title": "PF2e HUD",
-    "description": "",
+    "title": "PF2e HUD (한국어)",
+    "description": "Foundry VTT의 Pathfinder Second Edition 시스템용 통합 HUD 모음(고정/토큰/툴팁/사이드바/트래커 등) — 한국어 번역본.",
     "authors": [
         {
             "name": "Idle",
             "discord": "idleatre"
+        },
+        {
+            "name": "sepi (한국어 번역)"
         }
     ],
     "esmodules": [
@@ -16,13 +19,13 @@
         "verified": "14.361",
         "maximum": "14"
     },
-    "version": "2.49.0",
-    "url": "https://github.com/reonZ/pf2e-hud",
-    "readme": "https://github.com/reonZ/pf2e-hud/blob/master/README.md",
-    "manifest": "https://raw.githubusercontent.com/reonZ/pf2e-hud/master/module.json",
-    "download": "https://github.com/reonZ/pf2e-hud/releases/download/2.49.0/module.zip",
+    "version": "2.49.0-ko",
+    "url": "https://github.com/sepi-toolbox/pf2e-hud-ko",
+    "readme": "https://github.com/sepi-toolbox/pf2e-hud-ko/blob/main/README.md",
+    "manifest": "https://raw.githubusercontent.com/sepi-toolbox/pf2e-hud-ko/main/module.json",
+    "download": "https://github.com/sepi-toolbox/pf2e-hud-ko/archive/refs/heads/main.zip",
     "changelog": "https://github.com/reonZ/pf2e-hud/blob/master/CHANGELOG.md",
-    "bugs": "https://github.com/reonZ/pf2e-hud/issues",
+    "bugs": "https://github.com/sepi-toolbox/pf2e-hud-ko/issues",
     "styles": [
         "styles/pf2e-hud.css"
     ],
@@ -58,6 +61,11 @@
             "lang": "en",
             "name": "English",
             "path": "lang/en.json"
+        },
+        {
+            "lang": "ko",
+            "name": "한국어",
+            "path": "lang/ko.json"
         },
         {
             "lang": "pl",

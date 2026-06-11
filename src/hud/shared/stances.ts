@@ -7,7 +7,6 @@ import {
     EffectPF2e,
     FeatPF2e,
     findItemWithSourceId,
-    getFirstTokenThatMatches,
     getItemSourceFromUuid,
     isSupressedFeat,
     ItemUUID,
@@ -90,7 +89,7 @@ async function addStance(actor: CreaturePF2e, sourceUUID: DocumentUUID, createMe
 }
 
 function canUseStances(actor: ActorPF2e): boolean {
-    return !!getFirstTokenThatMatches(actor, (token) => token.inCombat);
+    return actor.getActiveTokens(false, true).some((token) => token.inCombat);
 }
 
 function getStances(actor: CreaturePF2e): StanceData[] | undefined {
